@@ -1,2 +1,2 @@
 Welcome to the hello-world wiki!
-![image](https://github.com/ling2019/hello-world/issues/4#issue-608023399)
+![Mar2020_stna01](https://user-images.githubusercontent.com/48800504/80448462-649da800-88ea-11ea-946c-21e13a3c76d8.png)
